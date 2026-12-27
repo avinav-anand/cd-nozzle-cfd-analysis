@@ -1,0 +1,15 @@
+# ANSYS Fluent / Workbench heavy files
+*.cas
+*.dat
+*.cas.h5
+*.dat.h5
+*.wbpj
+*_files/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db
