@@ -16,6 +16,6 @@ cd-nozzle-cfd-analysis/
 │   ├── Contours/
 │   ├── Plots/
 │   └── Data/
-└── 02_supersonic/           # Phase 2 contours, scaled residuals, and mass flux report
+└── 02_supersonic_inviscid/           # Phase 2 contours, scaled residuals, and mass flux report
     ├── contours/
     └── plots/
